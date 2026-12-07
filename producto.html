@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cargando...</title>
+  <meta name="description" content="Revisa los detalles antes de ir a la oferta oficial.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="preconnect" href="https://cdn.tailwindcss.com">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    details > summary { list-style: none; }
+    details > summary::-webkit-details-marker { display: none; }
+    details[open] .faq-icono { transform: rotate(45deg); }
+  </style>
+</head>
+<body data-page="producto" class="bg-white text-slate-900 antialiased">
+
+  <!-- BARRA SUPERIOR -->
+  <div class="max-w-xl mx-auto px-4 pt-4">
+    <a href="index.html" class="inline-flex items-center gap-1 text-sm text-slate-500 hover:text-slate-900">
+      <span aria-hidden="true">←</span> Ver todas las recomendaciones
+    </a>
+  </div>
+
+  <!-- ESTADO: CARGANDO -->
+  <div id="estado-cargando" class="max-w-xl mx-auto px-4 py-16 text-center text-slate-400 text-sm">
+    Cargando información...
+  </div>
+
+  <!-- ESTADO: NO ENCONTRADO -->
+  <div id="estado-error" class="hidden max-w-xl mx-auto px-4 py-16 text-center">
+    <p class="text-lg font-semibold">No encontramos este producto</p>
+    <p class="mt-2 text-sm text-slate-500">Puede que el enlace haya cambiado.</p>
+    <a href="index.html" class="mt-6 inline-block px-5 py-3 rounded-xl bg-slate-900 text-white text-sm font-semibold">Ir al catálogo</a>
+  </div>
+
+  <!-- CONTENIDO -->
+  <main id="contenido" class="hidden max-w-xl mx-auto px-4 pb-36">
+
+    <!-- 1. GANCHO -->
+    <section class="pt-6">
+      <div class="flex items-center gap-2">
+        <span id="p-badge" class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-semibold"></span>
+        <span id="p-plataforma" class="px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-medium"></span>
+      </div>
+      <h1 id="p-titulo" class="mt-4 text-3xl font-extrabold tracking-tight leading-tight"></h1>
+      <p id="p-subtitulo" class="mt-3 text-base text-slate-600 leading-relaxed"></p>
+      <img id="p-imagen" src="" alt="" width="800" height="600"
+        class="mt-6 w-full aspect-[4/3] object-cover rounded-2xl bg-slate-100 border border-slate-100">
+      <p id="p-precio" class="mt-4 text-sm text-slate-500"></p>
+    </section>
+
+    <!-- 2. PROBLEMA -->
+    <section class="mt-10 p-5 rounded-2xl bg-slate-50 border border-slate-100">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-slate-400">El problema</h2>
+      <p id="p-problema" class="mt-3 text-lg leading-relaxed font-medium"></p>
+    </section>
+
+    <!-- 3. BENEFICIOS -->
+    <section class="mt-10">
+      <h2 class="text-xl font-bold">Lo que obtienes</h2>
+      <ul id="p-beneficios" class="mt-4 space-y-3"></ul>
+    </section>
+
+    <!-- 4. PARA QUIÉN ES -->
+    <section id="bloque-para-quien" class="mt-10">
+      <h2 class="text-xl font-bold">¿Para quién es esto?</h2>
+      <ul id="p-para-quien" class="mt-4 space-y-3"></ul>
+    </section>
+
+    <!-- CTA intermedio -->
+    <div class="mt-10">
+      <a id="cta-medio" href="#" target="_blank" rel="noopener noreferrer sponsored nofollow"
+        class="block w-full text-center px-6 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold shadow-sm transition">
+        Ver oferta oficial ahora
+      </a>
+    </div>
+
+    <!-- 5. FAQS -->
+    <section class="mt-12">
+      <h2 class="text-xl font-bold">Preguntas frecuentes</h2>
+      <div id="p-faqs" class="mt-4 divide-y divide-slate-100 border-y border-slate-100"></div>
+    </section>
+
+    <!-- AVISO DE AFILIADO -->
+    <footer class="mt-14 pt-6 border-t border-slate-100">
+      <p class="text-[11px] leading-relaxed text-slate-400">
+        Divulgación: esta página contiene enlaces de afiliado. Si compras a través de ellos, puedo recibir una comisión sin costo adicional para ti.
+        La compra, el acceso, la garantía y el soporte los gestiona directamente la plataforma oficial (Hotmart u otra).
+        Los resultados dependen del esfuerzo de cada persona y no están garantizados. Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.
+      </p>
+      <p class="mt-3 text-[11px] text-slate-400">© <span id="anio"></span> Tu Proyecto</p>
+    </footer>
+  </main>
+
+  <!-- 6. BOTÓN FIJO (STICKY) -->
+  <div id="sticky-cta" class="hidden fixed bottom-0 inset-x-0 z-20 bg-white/95 backdrop-blur border-t border-slate-200"
+    style="padding-bottom: env(safe-area-inset-bottom);">
+    <div class="max-w-xl mx-auto px-4 py-3 flex items-center gap-3">
+      <div class="min-w-0 flex-1">
+        <p id="sticky-titulo" class="text-xs text-slate-500 truncate"></p>
+        <p id="sticky-precio" class="text-sm font-bold truncate"></p>
+      </div>
+      <a id="cta-sticky" href="#" target="_blank" rel="noopener noreferrer sponsored nofollow"
+        class="shrink-0 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-md transition">
+        Ver oferta oficial →
+      </a>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

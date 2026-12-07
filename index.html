@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis recomendaciones | Tu Proyecto</title>
+  <meta name="description" content="Cursos, herramientas y gadgets recomendados. Enlaces directos a las ofertas oficiales.">
+  <meta name="theme-color" content="#0f172a">
+  <!-- Open Graph para que el enlace se vea bien al compartir -->
+  <meta property="og:title" content="Mis recomendaciones">
+  <meta property="og:description" content="Cursos, herramientas y gadgets que realmente valen la pena.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://cdn.tailwindcss.com">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { scrollbar-width: none; }
+  </style>
+</head>
+<body data-page="hub" class="bg-slate-50 text-slate-900 antialiased">
+
+  <main class="max-w-md mx-auto px-4 pb-16">
+
+    <!-- PERFIL -->
+    <header class="pt-10 pb-6 text-center">
+      <div id="perfil-avatar" class="mx-auto w-24 h-24 rounded-full bg-slate-900 text-white flex items-center justify-center text-2xl font-bold ring-4 ring-white shadow-md overflow-hidden">
+        TP
+      </div>
+      <h1 id="perfil-nombre" class="mt-4 text-xl font-bold tracking-tight">Tu Proyecto</h1>
+      <p id="perfil-bio" class="mt-2 text-sm text-slate-600 leading-relaxed px-4">
+        Herramientas, cursos y gadgets que realmente valen la pena.
+      </p>
+    </header>
+
+    <!-- FILTROS -->
+    <nav aria-label="Filtrar productos" class="sticky top-0 z-10 -mx-4 px-4 py-3 bg-slate-50/90 backdrop-blur">
+      <div class="flex gap-2 overflow-x-auto no-scrollbar">
+        <button type="button" data-filtro="todos"
+          class="filtro-btn shrink-0 px-4 py-2 rounded-full text-sm font-medium border transition bg-slate-900 text-white border-slate-900">
+          Todos
+        </button>
+        <button type="button" data-filtro="digital"
+          class="filtro-btn shrink-0 px-4 py-2 rounded-full text-sm font-medium border transition bg-white text-slate-700 border-slate-200">
+          Cursos / Guías
+        </button>
+        <button type="button" data-filtro="fisico"
+          class="filtro-btn shrink-0 px-4 py-2 rounded-full text-sm font-medium border transition bg-white text-slate-700 border-slate-200">
+          Gadgets / Productos
+        </button>
+      </div>
+    </nav>
+
+    <!-- LISTA DE PRODUCTOS -->
+    <section id="lista-productos" class="mt-4 grid gap-4" aria-live="polite">
+      <!-- Esqueleto de carga -->
+      <div class="animate-pulse bg-white rounded-2xl h-72 border border-slate-100"></div>
+      <div class="animate-pulse bg-white rounded-2xl h-72 border border-slate-100"></div>
+    </section>
+
+    <p id="lista-vacia" class="hidden mt-8 text-center text-sm text-slate-500">
+      No hay productos en esta categoría todavía.
+    </p>
+
+    <!-- AVISO DE AFILIADO -->
+    <footer class="mt-12 pt-6 border-t border-slate-200 text-center">
+      <p class="text-[11px] leading-relaxed text-slate-400">
+        Divulgación: algunos enlaces de esta página son enlaces de afiliado. Si compras a través de ellos, puedo recibir una comisión sin costo adicional para ti.
+        Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.
+        Los precios son referenciales y pueden cambiar en la tienda oficial.
+      </p>
+      <p class="mt-3 text-[11px] text-slate-400">© <span id="anio"></span> Tu Proyecto</p>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

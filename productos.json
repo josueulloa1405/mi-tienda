@@ -1,0 +1,113 @@
+{
+  "perfil": {
+    "nombre": "Tu Proyecto",
+    "bio": "Herramientas, cursos y gadgets que realmente valen la pena. Probados y filtrados para ti.",
+    "avatar_url": "",
+    "iniciales": "TP"
+  },
+  "productos": [
+    {
+      "id": "curso-excel",
+      "tipo": "digital",
+      "plataforma": "Hotmart",
+      "titulo": "Excel de Cero a Profesional",
+      "subtitulo": "Domina fórmulas, tablas dinámicas y dashboards aunque nunca hayas abierto Excel.",
+      "precio_referencia": "Desde $27",
+      "imagen_url": "https://placehold.co/800x600/0f172a/ffffff/png?text=Curso+Excel",
+      "enlace_afiliado": "https://go.hotmart.com/TU_CODIGO_AQUI",
+      "badge": "Más vendido",
+      "beneficios": [
+        "Aprende a tu ritmo con clases cortas y prácticas",
+        "Plantillas descargables listas para usar en tu trabajo",
+        "Acceso de por vida y actualizaciones incluidas",
+        "Garantía de reembolso de 7 días de Hotmart"
+      ],
+      "problema_que_resuelve": "¿Pierdes horas haciendo a mano lo que Excel podría hacer en segundos? Este curso te enseña paso a paso a automatizar reportes, ordenar datos y presentar resultados que impresionan a tu jefe o a tus clientes.",
+      "para_quien": [
+        "Estudiantes y recién graduados que quieren destacar en entrevistas",
+        "Profesionales que usan Excel a diario y sienten que van lentos",
+        "Emprendedores que quieren controlar ventas, gastos e inventario"
+      ],
+      "faqs": [
+        {
+          "pregunta": "¿Necesito conocimientos previos?",
+          "respuesta": "No. El curso empieza desde lo más básico y avanza de forma progresiva."
+        },
+        {
+          "pregunta": "¿Y si no me gusta?",
+          "respuesta": "Hotmart ofrece una garantía de 7 días: si no te convence, solicitas el reembolso desde tu cuenta."
+        },
+        {
+          "pregunta": "¿Cómo accedo después de pagar?",
+          "respuesta": "Recibes un correo de Hotmart con tu acceso inmediato a la plataforma de clases."
+        }
+      ]
+    },
+    {
+      "id": "mini-proyector-temu",
+      "tipo": "fisico",
+      "plataforma": "Temu",
+      "titulo": "Mini Proyector Portátil HD",
+      "subtitulo": "Convierte cualquier pared en un cine. Compatible con celular, laptop y consolas.",
+      "precio_referencia": "Aprox. $35",
+      "imagen_url": "https://placehold.co/800x600/1e293b/ffffff/png?text=Mini+Proyector",
+      "enlace_afiliado": "https://temu.to/k/TU_CODIGO_AQUI",
+      "badge": "Oferta",
+      "beneficios": [
+        "Tamaño compacto, cabe en una mano",
+        "Conexión HDMI y USB",
+        "Ideal para películas, series y videojuegos",
+        "Envío a domicilio"
+      ],
+      "problema_que_resuelve": "Ver películas en el celular cansa la vista. Este mini proyector te da una pantalla grande sin gastar en un televisor nuevo.",
+      "para_quien": [
+        "Quienes quieren noches de cine en casa sin gastar mucho",
+        "Estudiantes que viven en cuartos pequeños",
+        "Familias con niños que ven dibujos animados"
+      ],
+      "faqs": [
+        {
+          "pregunta": "¿Funciona de día?",
+          "respuesta": "Rinde mejor en ambientes oscuros o con poca luz, como la mayoría de proyectores de este rango."
+        },
+        {
+          "pregunta": "¿Cuánto tarda el envío?",
+          "respuesta": "Depende de tu país; Temu muestra la fecha estimada antes de pagar."
+        }
+      ]
+    },
+    {
+      "id": "audifonos-inalambricos-amazon",
+      "tipo": "fisico",
+      "plataforma": "Amazon",
+      "titulo": "Audífonos Inalámbricos con Cancelación de Ruido",
+      "subtitulo": "Sonido claro, batería de larga duración y estuche de carga compacto.",
+      "precio_referencia": "Aprox. $49",
+      "imagen_url": "https://placehold.co/800x600/334155/ffffff/png?text=Audifonos",
+      "enlace_afiliado": "https://amzn.to/TU_CODIGO_AQUI",
+      "badge": "Recomendado",
+      "beneficios": [
+        "Cancelación de ruido para concentrarte",
+        "Batería para todo el día con el estuche",
+        "Resistentes al sudor, ideales para el gym",
+        "Política de devoluciones de Amazon"
+      ],
+      "problema_que_resuelve": "El ruido del bus, la oficina o la casa no te deja concentrarte. Estos audífonos te aíslan para que trabajes, estudies o entrenes sin distracciones.",
+      "para_quien": [
+        "Personas que trabajan o estudian en lugares ruidosos",
+        "Quienes entrenan y necesitan audífonos que no se caigan",
+        "Viajeros frecuentes"
+      ],
+      "faqs": [
+        {
+          "pregunta": "¿Son compatibles con iPhone y Android?",
+          "respuesta": "Sí, se conectan por Bluetooth con cualquier teléfono moderno."
+        },
+        {
+          "pregunta": "¿Puedo devolverlos?",
+          "respuesta": "Aplica la política de devoluciones de Amazon; revisa las condiciones en la página del producto."
+        }
+      ]
+    }
+  ]
+}
